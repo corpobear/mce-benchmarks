@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "MCE Benchmarks"
+message: "If you use this repository, please cite it as below."
+type: software
+authors:
+  - name: "AxioVect / corpobear contributors"
+repository-code: "https://github.com/corpobear/mce-benchmarks"
+url: "https://axiovect.com"
+license: Apache-2.0
+abstract: >-
+  Open, independently reproducible mathematical verification and acceptance
+  benchmarks associated with AxioVect's Mathematical Cognition Engine (MCE).
+  Reference implementations in this repository are not the proprietary MCE runtime.

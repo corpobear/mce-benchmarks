@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B004",
+  "sources": [
+    {
+      "role": "primary_manuscript_pdf",
+      "title": "More Than Two Thirds of the Zeros of the Riemann Zeta Function Are Simple and on the Critical Line",
+      "author": "Claude / Anthropic",
+      "reported_date": "2026-08-11",
+      "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "sha256": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+      "targets": ["Lemma 3.2 Eq. (3.1)", "Lemma 5.6 Eq. (5.13)"]
+    }
+  ],
+  "domain_note": "Prior experiment domain (569025 pairs) is not reconstructible from public brief metadata; this benchmark defines and documents a new finite Hermitian domain."
+}
