@@ -1,0 +1,10 @@
+{
+  "benchmark_id": "B003",
+  "slug": "b003-matrix-multiplication",
+  "version": "0.1.0",
+  "organization": "Google DeepMind",
+  "title": "Rank-48 decomposition of 4×4 complex matrix multiplication",
+  "claim_summary": "Exact verification that the published rank-48 factors reconstruct the <4,4,4> matrix-multiplication tensor.",
+  "scope": "Exact verification of the supplied decomposition. No speed superiority or global rank optimality claims.",
+  "arithmetic": "Scaled Gaussian integers (×2) with exact Python int reconstruction"
+}

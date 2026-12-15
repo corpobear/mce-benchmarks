@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+
+# Large fetched caches (prefer checksummed download)
+benchmarks/*/inputs/cache/
+benchmarks/*/inputs/kissing_vectors.json
+benchmarks/*/inputs/decomposition_444.json
+*.pdf
+!docs/**/*.pdf
+
+# Local animation scratch
+*.mp4
+/tmp/

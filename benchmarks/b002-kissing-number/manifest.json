@@ -1,0 +1,10 @@
+{
+  "benchmark_id": "B002",
+  "slug": "b002-kissing-number",
+  "version": "0.1.0",
+  "organization": "Google DeepMind",
+  "title": "Kissing number lower bound in dimension 11",
+  "claim_summary": "Finite construction of 593 integer vectors in R^11 establishing K(11) ≥ 593 via the AlphaEvolve lemma.",
+  "scope": "Exact integer verification of the finite construction. Not a proof of optimality of K(11).",
+  "arithmetic": "Python arbitrary-precision integers"
+}

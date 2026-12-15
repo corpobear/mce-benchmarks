@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://axiovect.com/schemas/benchmark-result.schema.json",
+  "title": "MCE Benchmark Result",
+  "type": "object",
+  "required": [
+    "benchmark_id",
+    "version",
+    "claim",
+    "verdict",
+    "mce_runtime_eval",
+    "limitations",
+    "provenance"
+  ],
+  "properties": {
+    "benchmark_id": { "type": "string" },
+    "version": { "type": "string" },
+    "claim": { "type": "string" },
+    "organization": { "type": "string" },
+    "scope": { "type": "string" },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "EXACT_IDENTITY_VERIFIED",
+        "FINITE_DOMAIN_PASS",
+        "NUMERICALLY_REPRODUCED",
+        "COUNTEREXAMPLE_FOUND",
+        "INCONCLUSIVE",
+        "UNSUPPORTED",
+        "REPRODUCTION_FAILED"
+      ]
+    },
+    "mce_runtime_eval": {
+      "type": "string",
+      "const": "NOT_RUN",
+      "description": "Proprietary MCE is not executed in this repository."
+    },
+    "primary_urls": { "type": "array", "items": { "type": "string" } },
+    "provenance": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "sources": { "type": "array" },
+        "assumptions": { "type": "array", "items": { "type": "string" } },
+        "arithmetic": { "type": "string" },
+        "repo_commit": { "type": ["string", "null"] }
+      }
+    },
+    "environment": { "type": "object" },
+    "metrics": { "type": "object" },
+    "tests": { "type": "object" },
+    "adversarial": { "type": "object" },
+    "witnesses": { "type": "array" },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

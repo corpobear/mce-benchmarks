@@ -1,0 +1,16 @@
+{
+  "benchmark_id": "B001",
+  "slug": "b001-wall-d2",
+  "version": "0.1.0",
+  "organization": "OpenAI",
+  "title": "Wall D(2) twisted Fox boundary matrix",
+  "claim_summary": "Independent reconstruction of the twisted Fox matrix in Eq. (15) over Q(ζ), ζ²+ζ+1=0, and verification of the nonzero minor in Eq. (16).",
+  "scope": "Exact algebraic verification of the published 4×5 twisted boundary matrix and rank/injectivity minor. Does not prove the full topological counterexample theorem.",
+  "arithmetic": "SymPy CyclotomicField(3) / QQ(ω) with ω²+ω+1=0",
+  "scripts": {
+    "fetch": "fetch_inputs.py",
+    "verify": "verify.py",
+    "adversarial": "adversarial.py",
+    "animate": "animate.py"
+  }
+}

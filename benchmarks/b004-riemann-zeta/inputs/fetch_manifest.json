@@ -1,0 +1,11 @@
+{
+  "domain_note": "Prior experiment domain (569025 pairs) is not reconstructible from public brief metadata; this benchmark defines and documents a new finite Hermitian domain.",
+  "sources": [
+    {
+      "path": "inputs/cache/riemann_zeta.pdf",
+      "role": "primary_manuscript_pdf",
+      "sha256": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+      "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+    }
+  ]
+}

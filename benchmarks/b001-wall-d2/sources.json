@@ -1,0 +1,30 @@
+{
+  "benchmark_id": "B001",
+  "sources": [
+    {
+      "role": "primary_manuscript_pdf",
+      "title": "A Counterexample to Wall's D(2) Problem",
+      "author": "OpenAI",
+      "date": "2026-10-06",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/wall-d2-counterexample.pdf",
+      "html_url": "https://github.com/openai/math/blob/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/wall-d2-counterexample.pdf",
+      "repo": "https://github.com/openai/math",
+      "repo_commit_pin": "d8a83e95f2784780115951f4e26343f0de305676",
+      "sha256": "e34de3716e64bba49880fff61808d5065477785596703bc0debf2379ad246c0c",
+      "license": "Apache-2.0",
+      "equations": ["(15)", "(16)"],
+      "section": "Section 4 / Lemma on twisted vanishing"
+    },
+    {
+      "role": "primary_latex",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/sections/04-construction.tex",
+      "label": "eq:fox-matrix",
+      "sha256_note": "Verified at fetch time against downloaded bytes"
+    },
+    {
+      "role": "readme",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/README.md",
+      "sha256": "6673f480cadf60e185260e745cb81894e79158a42ddab2e8cbeda24371559835"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "adversarial": {
+    "coeff_corruptions_detected": 2304,
+    "coeff_corruptions_total": 2304,
+    "cross_checks": [
+      {
+        "agree": true,
+        "full": true,
+        "idx": 1,
+        "incremental": true
+      },
+      {
+        "agree": true,
+        "full": true,
+        "idx": 100,
+        "incremental": true
+      },
+      {
+        "agree": true,
+        "full": true,
+        "idx": 500,
+        "incremental": true
+      },
+      {
+        "agree": true,
+        "full": true,
+        "idx": 1000,
+        "incremental": true
+      },
+      {
+        "agree": true,
+        "full": true,
+        "idx": 2000,
+        "incremental": true
+      },
+      {
+        "agree": true,
+        "full": true,
+        "idx": 2304,
+        "incremental": true
+      }
+    ],
+    "incorrect_entry_distribution": {
+      "1024": 4,
+      "1536": 4,
+      "2048": 6,
+      "256": 8,
+      "3072": 2,
+      "384": 8,
+      "512": 8,
+      "768": 8
+    },
+    "rank_one_removals_detected": 48,
+    "removal_details": [
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 0
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 1
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 2
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1536,
+        "term": 3
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 4
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 5
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 6
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 7
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 2048,
+        "term": 8
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 9
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 10
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 2048,
+        "term": 11
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 12
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 13
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1024,
+        "term": 14
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 15
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1536,
+        "term": 16
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 17
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 2048,
+        "term": 18
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 19
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 20
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1024,
+        "term": 21
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 22
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 23
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 2048,
+        "term": 24
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 25
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 26
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 2048,
+        "term": 27
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 28
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 29
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 30
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1024,
+        "term": 31
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 32
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1536,
+        "term": 33
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 2048,
+        "term": 34
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 35
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 36
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 3072,
+        "term": 37
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 38
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1536,
+        "term": 39
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 768,
+        "term": 40
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 41
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 256,
+        "term": 42
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 3072,
+        "term": 43
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 44
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 384,
+        "term": 45
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 512,
+        "term": 46
+      },
+      {
+        "detected": true,
+        "incorrect_entries": 1024,
+        "term": 47
+      }
+    ]
+  },
+  "benchmark_id": "B003",
+  "claim": "Single-coefficient +0.5 corruptions and rank-one removals are detected by exact residual.",
+  "environment": {
+    "cpu_count": 4,
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.12.3",
+    "sympy": "1.14.0"
+  },
+  "limitations": [
+    "Does not enumerate all mathematically invalid tensors"
+  ],
+  "mce_runtime_eval": "NOT_RUN",
+  "metrics": {
+    "wall_seconds": 2.226462
+  },
+  "not_mce_runtime": true,
+  "notes": [],
+  "organization": "Google DeepMind",
+  "primary_urls": [
+    "https://arxiv.org/pdf/2506.13131",
+    "https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+  ],
+  "provenance": {
+    "arithmetic": "Scaled Gaussian integers",
+    "assumptions": [
+      "Corruption +0.5 on real part of each half-integer coefficient",
+      "Incremental residual cross-checked against full reconstruction samples"
+    ],
+    "repo_commit": "7e427db1ac576dec1f73ca33587b02dc10364aca",
+    "sources": [
+      {
+        "arxiv": "2506.13131",
+        "role": "paper",
+        "sha256": "eae1f3c56d13ebc4966e4efc57d40ee27cbb4af55329770c113dedf14460970b",
+        "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+        "url": "https://arxiv.org/pdf/2506.13131"
+      },
+      {
+        "cell": "Rank-48 decomposition of <4,4,4> over 0.5*C / decomposition_444",
+        "commit": "4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+        "license": "Apache-2.0",
+        "role": "official_data_notebook",
+        "sha256": "2cce2543e48c89aa3e91614272a698a0147dd2548ea11cf92f1292b7435d38ff",
+        "url": "https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+      }
+    ]
+  },
+  "scope": "Adversarial residual tests on the rank-48 decomposition.",
+  "standalone_reference": true,
+  "tests": {},
+  "verdict": "FINITE_DOMAIN_PASS",
+  "version": "0.1.0",
+  "witnesses": []
+}

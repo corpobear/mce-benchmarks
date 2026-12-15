@@ -1,0 +1,10 @@
+{
+  "benchmark_id": "B004",
+  "slug": "b004-riemann-zeta",
+  "version": "0.1.0",
+  "organization": "Anthropic",
+  "title": "Riemann zeta rank–trace inequality and window constant",
+  "claim_summary": "Finite-domain exact tests of Lemma 3.2 (3.1) and high-precision reconstruction of Lemma 5.6 R(ψ_MT).",
+  "scope": "Finite-domain inequality testing + numerical constant reconstruction. Does not establish the full analytical theorem or RH.",
+  "arithmetic": "Exact rational Hermitian forms (SymPy) + mpmath high-precision quadrature"
+}

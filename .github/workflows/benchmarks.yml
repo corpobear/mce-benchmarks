@@ -1,0 +1,24 @@
+name: benchmarks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Unit tests
+        run: pytest -q
+      - name: B001 smoke e2e
+        run: python tools/run_all.py --smoke
+      - name: Validate results
+        run: python tools/validate_results.py

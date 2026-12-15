@@ -1,0 +1,17 @@
+{
+  "derived_sha256": "5b3457bdae7853fcd553e580ab1d17f5aee7d47d73d440454362b3a1f33de5ff",
+  "sources": [
+    {
+      "path": "inputs/cache/2506.13131",
+      "role": "paper",
+      "sha256": "eae1f3c56d13ebc4966e4efc57d40ee27cbb4af55329770c113dedf14460970b",
+      "url": "https://arxiv.org/pdf/2506.13131"
+    },
+    {
+      "path": "inputs/cache/mathematical_results.ipynb",
+      "role": "official_data_notebook",
+      "sha256": "2cce2543e48c89aa3e91614272a698a0147dd2548ea11cf92f1292b7435d38ff",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+    }
+  ]
+}
