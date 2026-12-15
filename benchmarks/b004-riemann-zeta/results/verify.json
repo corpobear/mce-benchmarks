@@ -1,0 +1,107 @@
+{
+  "adversarial": {},
+  "benchmark_id": "B004",
+  "claim": "Lemma 3.2 Eq.(3.1) holds on the documented finite Hermitian domain; Lemma 5.6 R(\u03c8_MT) matches 1/2+(1/\u221a2)cot(1/\u221a2) at high precision.",
+  "environment": {
+    "cpu_count": 4,
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.12.3",
+    "sympy": "1.14.0"
+  },
+  "limitations": [
+    "Finite domain only \u2014 not a proof of Lemma 3.2 in full generality (though tested instances use the published inequality)",
+    "Does not prove Theorem A / RH / global zero proportions",
+    "Prior experiment pair counts not reconstructed; new domain results reported honestly",
+    "MCE runtime not executed"
+  ],
+  "mce_runtime_eval": "NOT_RUN",
+  "metrics": {
+    "wall_seconds": 1.652141
+  },
+  "not_mce_runtime": true,
+  "notes": [
+    "simple critical-line LB \u2248 67.250070367941164573438%",
+    "distinct zeros LB \u2248 83.625035183970582286719%"
+  ],
+  "organization": "Anthropic",
+  "primary_urls": [
+    "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+  ],
+  "provenance": {
+    "arithmetic": "SymPy exact rationals for (3.1); mpmath quad for (5.13)",
+    "assumptions": [
+      "Prior experiment domain (569025 pairs) is not reconstructible from public brief metadata; this benchmark defines and documents a new finite Hermitian domain.",
+      "NEW documented domain (prior 569025-pair experiment not reconstructible): real symmetric matrices of size d\u2208{1,2} with diagonal entries in {-2,-1,0,1,2} and off-diagonal entries in {-1,0,1}. Pairs (P,Q) retained only when P is positive semidefinite. For each admissible pair, test Eq. (3.1) with r=rank(P) and b=n_+(Q). Results are not tuned to match prior counts.",
+      "r := rank(P), b := n_+(Q) as in Lemma 3.2 statement"
+    ],
+    "repo_commit": "7e427db1ac576dec1f73ca33587b02dc10364aca",
+    "sources": [
+      {
+        "author": "Claude / Anthropic",
+        "reported_date": "2026-08-11",
+        "role": "primary_manuscript_pdf",
+        "sha256": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+        "targets": [
+          "Lemma 3.2 Eq. (3.1)",
+          "Lemma 5.6 Eq. (5.13)"
+        ],
+        "title": "More Than Two Thirds of the Zeros of the Riemann Zeta Function Are Simple and on the Critical Line",
+        "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+      }
+    ]
+  },
+  "scope": "Finite-domain inequality testing + numerical constant reconstruction. Does not establish the full analytical theorem or RH.",
+  "standalone_reference": true,
+  "tests": {
+    "constants": {
+      "R_psi0_error": "0.0",
+      "R_psi0_expected": "4/3",
+      "R_psi0_numeric": "1.3333333333333333333333",
+      "R_psiMT_abs_error": "0.0",
+      "R_psiMT_closed_form": "1/2 + sqrt(2)*cot(sqrt(2)/2)/2",
+      "R_psiMT_closed_numeric": "1.3274992963205883542656",
+      "R_psiMT_numeric": "1.3274992963205883542656",
+      "distinct_zeros_LB": "0.83625035183970582286719",
+      "distinct_zeros_LB_percent": "83.625035183970582286719",
+      "precision_bits": 80,
+      "simple_critical_line_LB": "0.67250070367941164573438",
+      "simple_critical_line_LB_percent": "67.250070367941164573438"
+    },
+    "constants_ok": true,
+    "domain": {
+      "admissible_pairs": 1290,
+      "domain": {
+        "description": "NEW documented domain (prior 569025-pair experiment not reconstructible): real symmetric matrices of size d\u2208{1,2} with diagonal entries in {-2,-1,0,1,2} and off-diagonal entries in {-1,0,1}. Pairs (P,Q) retained only when P is positive semidefinite. For each admissible pair, test Eq. (3.1) with r=rank(P) and b=n_+(Q). Results are not tuned to match prior counts.",
+        "diag_values": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "dimensions": [
+          1,
+          2
+        ],
+        "name": "H_real_symmetric_small_v1",
+        "offdiag_values": [
+          -1,
+          0,
+          1
+        ]
+      },
+      "equalities": 14,
+      "inequality_evaluations": 1290,
+      "noncommuting": 788,
+      "pass": true,
+      "violation_witnesses": [],
+      "violations": 0
+    }
+  },
+  "verdict": "FINITE_DOMAIN_PASS",
+  "version": "0.1.0",
+  "witnesses": []
+}

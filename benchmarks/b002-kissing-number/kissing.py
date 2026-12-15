@@ -22,29 +22,16 @@ def load_vectors(path: Path) -> list[list[int]]:
 
 
 def extract_vectors_from_notebook(nb_path: Path) -> list[list[int]]:
-    import ast
+    import numpy as np
 
     nb = json.loads(nb_path.read_text(encoding="utf-8"))
     for cell in nb.get("cells", []):
         src = "".join(cell.get("source", []))
         if "sphere_centers" in src and "126140549599" in src:
-            # Parse the np.array([...]) literal by extracting the list
-            start = src.find("np.array(")
-            if start < 0:
-                raise ValueError("sphere_centers assignment not found")
-            # Find matching paren for np.array(
-            i = start + len("np.array(")
-            depth = 1
-            j = i
-            while j < len(src) and depth:
-                if src[j] == "(":
-                    depth += 1
-                elif src[j] == ")":
-                    depth -= 1
-                j += 1
-            literal = src[i : j - 1]
-            arr = ast.literal_eval(literal)
-            return [[int(x) for x in row] for row in arr]
+            ns: dict = {}
+            exec(src, {"np": np, "itertools": __import__("itertools")}, ns)
+            sc = ns["sphere_centers"]
+            return [[int(x) for x in row] for row in sc]
     raise ValueError("Kissing data cell not found in notebook")
 
 

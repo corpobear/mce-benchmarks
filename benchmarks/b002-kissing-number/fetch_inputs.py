@@ -46,15 +46,14 @@ def main() -> int:
     kissing = _kissing()
     vectors = kissing.extract_vectors_from_notebook(nb_path)
     out = HERE / "inputs" / "kissing_vectors.json"
+    # Canonical JSON: no spaces, stable integer lists
     payload = json.dumps(vectors, separators=(",", ":")).encode()
     expected = sources.get("derived_artifact", {}).get("sha256")
     digest = sha256_bytes(payload)
+    out.write_bytes(payload)
     if expected and digest != expected:
-        # Still write, but fail — extraction must be stable
-        out.write_bytes(payload)
         print(f"Derived SHA mismatch: expected {expected}, got {digest}", file=sys.stderr)
         return 1
-    out.write_bytes(payload)
     print(f"extracted {len(vectors)} vectors sha256={digest}")
     write_json(HERE / "inputs" / "fetch_manifest.json", {"sources": records, "derived_sha256": digest})
     return 0

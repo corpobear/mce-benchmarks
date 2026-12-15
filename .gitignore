@@ -16,6 +16,8 @@ htmlcov/
 
 # Large fetched caches (prefer checksummed download)
 benchmarks/*/inputs/cache/
+benchmarks/*/inputs/kissing_vectors.json
+benchmarks/*/inputs/decomposition_444.json
 *.pdf
 !docs/**/*.pdf
 

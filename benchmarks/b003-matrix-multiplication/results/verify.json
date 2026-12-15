@@ -1,0 +1,81 @@
+{
+  "adversarial": {},
+  "benchmark_id": "B003",
+  "claim": "Published rank-48 factors reconstruct the canonical <4,4,4> matrix-multiplication tensor exactly.",
+  "environment": {
+    "cpu_count": 4,
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.12.3",
+    "sympy": "1.14.0"
+  },
+  "limitations": [
+    "Does not claim R(<4,4,4>)=48 globally",
+    "Does not claim runtime superiority",
+    "MCE runtime not executed"
+  ],
+  "mce_runtime_eval": "NOT_RUN",
+  "metrics": {
+    "wall_seconds": 0.043501
+  },
+  "not_mce_runtime": true,
+  "notes": [],
+  "organization": "Google DeepMind",
+  "primary_urls": [
+    "https://arxiv.org/pdf/2506.13131",
+    "https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+  ],
+  "provenance": {
+    "arithmetic": "Scaled Gaussian integers (Python int)",
+    "assumptions": [
+      "Factor entries are half-integer complex; scaled by 2 to Gaussian integers",
+      "Tensor reconstruction via sum of rank-one outer products"
+    ],
+    "repo_commit": "7e427db1ac576dec1f73ca33587b02dc10364aca",
+    "sources": [
+      {
+        "arxiv": "2506.13131",
+        "role": "paper",
+        "sha256": "eae1f3c56d13ebc4966e4efc57d40ee27cbb4af55329770c113dedf14460970b",
+        "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+        "url": "https://arxiv.org/pdf/2506.13131"
+      },
+      {
+        "cell": "Rank-48 decomposition of <4,4,4> over 0.5*C / decomposition_444",
+        "commit": "4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+        "license": "Apache-2.0",
+        "role": "official_data_notebook",
+        "sha256": "2cce2543e48c89aa3e91614272a698a0147dd2548ea11cf92f1292b7435d38ff",
+        "url": "https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+      }
+    ]
+  },
+  "scope": "Exact verification of supplied decomposition. No speed or global-rank optimality claims.",
+  "standalone_reference": true,
+  "tests": {
+    "coefficient_count": 2304,
+    "mismatches_sample": [],
+    "residual_zero": true,
+    "shapes": [
+      [
+        16,
+        48
+      ],
+      [
+        16,
+        48
+      ],
+      [
+        16,
+        48
+      ]
+    ],
+    "tensor_entries_matched": 4096,
+    "tensor_entries_total": 4096
+  },
+  "verdict": "EXACT_IDENTITY_VERIFIED",
+  "version": "0.1.0",
+  "witnesses": []
+}

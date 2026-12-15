@@ -38,13 +38,15 @@ def main() -> int:
         reconstructed = fox.reconstruct_fox_matrix()
         cmp_ = fox.compare_matrices(reconstructed, published)
         minor = fox.nonzero_minor_eq16(reconstructed)
-        # Character relation sanity (manuscript check)
+        # Character relation sanity (manuscript check); compare via simplify
+        from sympy import simplify
+
         z = fox.ω
         rel_ok = (
-            z == z**4
+            simplify(z - z**4) == 0
             and (-1) == ((-1) ** 3)
             and (-1) == ((-1) ** 13)
-            and (z**2) == (z**5)
+            and simplify(z**2 - z**5) == 0
         )
 
     all_match = cmp_["matches"] == 20 and not cmp_["mismatches"]

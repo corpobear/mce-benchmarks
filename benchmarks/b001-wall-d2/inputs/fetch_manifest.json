@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "bytes": 338287,
+      "path": "inputs/cache/wall-d2-counterexample.pdf",
+      "role": "primary_manuscript_pdf",
+      "sha256": "e34de3716e64bba49880fff61808d5065477785596703bc0debf2379ad246c0c",
+      "sha256_verified": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/wall-d2-counterexample.pdf"
+    },
+    {
+      "bytes": 6906,
+      "path": "inputs/cache/04-construction.tex",
+      "role": "primary_latex",
+      "sha256": "f6348ca27344cd80ef0e1e8096aad5ab27a3d5821fb5c25b2ec0a8051f0b1ce5",
+      "sha256_verified": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/build/sections/04-construction.tex"
+    },
+    {
+      "bytes": 570,
+      "path": "inputs/cache/README.md",
+      "role": "readme",
+      "sha256": "6673f480cadf60e185260e745cb81894e79158a42ddab2e8cbeda24371559835",
+      "sha256_verified": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/README.md"
+    }
+  ]
+}

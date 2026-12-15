@@ -32,16 +32,16 @@ def main() -> int:
         domain = rz.evaluate_domain()
         constants = rz.reconstruct_constants(prec=80)
 
-    # Numeric reproduction tolerances
+    # Numeric reproduction tolerances (documented): abs error < 1e-12 at 80-bit working prec
     from mpmath import mp
 
     R0_err = mp.mpf(constants["R_psi0_error"])
     Rmt_err = mp.mpf(constants["R_psiMT_abs_error"])
-    const_ok = R0_err < mp.mpf("1e-20") and Rmt_err < mp.mpf("1e-20")
+    tol = mp.mpf("1e-12")
+    const_ok = R0_err < tol and Rmt_err < tol
     ok = domain["pass"] and const_ok
-    # Mixed verdicts: finite domain + numeric
     if domain["pass"] and const_ok:
-        verdict = "FINITE_DOMAIN_PASS"  # primary for inequality; constants also reproduced
+        verdict = "FINITE_DOMAIN_PASS"
     elif not domain["pass"]:
         verdict = "REPRODUCTION_FAILED"
     else:

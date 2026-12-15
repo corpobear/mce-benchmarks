@@ -241,26 +241,23 @@ def r_psi_closed_form_mt():
 
 
 def r_psi_numeric(psi, prec: int = 80) -> mp.mpf:
-    """Numerically integrate Eq. (5.13) for a given even window ψ on [-1/2,1/2]."""
+    """Numerically integrate Eq. (5.13) for a given even window ψ on [-1/2,1/2].
+
+    The double integral with |u-v| is split into u>v and u<v regions to avoid
+    the non-smooth diagonal that degrades naive nested quadrature.
+    """
     mp.prec = prec
     half = mp.mpf("0.5")
 
-    def integrand_num():
-        return mp.quad(lambda u: psi(u) ** 2, [-half, half])
+    int_psi2 = mp.quad(lambda u: psi(u) ** 2, [-half, half])
+    int_psi = mp.quad(lambda u: psi(u), [-half, half])
 
-    def integrand_den():
-        I = mp.quad(lambda u: psi(u), [-half, half])
-        return I**2
+    # 2 * ∫∫_{u>v} (u-v) ψ(u)ψ(v) du dv
+    def inner_lower(u):
+        return mp.quad(lambda v: (u - v) * psi(u) * psi(v), [-half, u])
 
-    def double():
-        return mp.quad(
-            lambda u: mp.quad(lambda v: abs(u - v) * psi(u) * psi(v), [-half, half]),
-            [-half, half],
-        )
-
-    num = integrand_num() + double()
-    den = integrand_den()
-    return num / den
+    double = 2 * mp.quad(inner_lower, [-half, half])
+    return (int_psi2 + double) / (int_psi**2)
 
 
 def psi_mt(u):

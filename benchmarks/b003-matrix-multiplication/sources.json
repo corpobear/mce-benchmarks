@@ -19,7 +19,7 @@
   ],
   "derived_artifact": {
     "name": "decomposition_444.json",
-    "sha256": "a291e7cf8fb34cd011e205fef31a2e4ef99a82c8ec9cff59939ecfea5e193dde",
+    "sha256": "fe16c09c5dae3ee772396be493b97e4e1111ad5d01eac120c3f379e57440476c",
     "description": "Factor matrices as lists of [re, im] floats that are exact half-integers"
   }
 }

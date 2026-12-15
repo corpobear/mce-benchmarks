@@ -1,0 +1,349 @@
+{
+  "adversarial": {
+    "all_rejected": true,
+    "modified_inequalities": [
+      {
+        "checked": 1290,
+        "counterexamples": 568,
+        "name": "drop_hs_term",
+        "rejected": true,
+        "witnesses": [
+          {
+            "P": [
+              [
+                0
+              ]
+            ],
+            "Q": [
+              [
+                2
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 0
+          },
+          {
+            "P": [
+              [
+                1
+              ]
+            ],
+            "Q": [
+              [
+                0
+              ]
+            ],
+            "b": 0,
+            "d": 1,
+            "r": 1
+          },
+          {
+            "P": [
+              [
+                1
+              ]
+            ],
+            "Q": [
+              [
+                1
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 1
+          }
+        ]
+      },
+      {
+        "checked": 1290,
+        "counterexamples": 22,
+        "name": "wrong_trace_coeff_on_P",
+        "rejected": true,
+        "witnesses": [
+          {
+            "P": [
+              [
+                1
+              ]
+            ],
+            "Q": [
+              [
+                0
+              ]
+            ],
+            "b": 0,
+            "d": 1,
+            "r": 1
+          },
+          {
+            "P": [
+              [
+                2
+              ]
+            ],
+            "Q": [
+              [
+                0
+              ]
+            ],
+            "b": 0,
+            "d": 1,
+            "r": 1
+          },
+          {
+            "P": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "Q": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "b": 0,
+            "d": 2,
+            "r": 1
+          }
+        ]
+      },
+      {
+        "checked": 1290,
+        "counterexamples": 108,
+        "name": "omit_inertia_correction",
+        "rejected": true,
+        "witnesses": [
+          {
+            "P": [
+              [
+                0
+              ]
+            ],
+            "Q": [
+              [
+                1
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 0
+          },
+          {
+            "P": [
+              [
+                0
+              ]
+            ],
+            "Q": [
+              [
+                2
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 0
+          },
+          {
+            "P": [
+              [
+                1
+              ]
+            ],
+            "Q": [
+              [
+                1
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 1
+          }
+        ]
+      },
+      {
+        "checked": 1290,
+        "counterexamples": 936,
+        "name": "flip_hs_sign",
+        "rejected": true,
+        "witnesses": [
+          {
+            "P": [
+              [
+                0
+              ]
+            ],
+            "Q": [
+              [
+                1
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 0
+          },
+          {
+            "P": [
+              [
+                0
+              ]
+            ],
+            "Q": [
+              [
+                2
+              ]
+            ],
+            "b": 1,
+            "d": 1,
+            "r": 0
+          },
+          {
+            "P": [
+              [
+                1
+              ]
+            ],
+            "Q": [
+              [
+                0
+              ]
+            ],
+            "b": 0,
+            "d": 1,
+            "r": 1
+          }
+        ]
+      }
+    ],
+    "per_inequality_counts": [
+      568,
+      22,
+      108,
+      936
+    ],
+    "total_counterexamples": 1634
+  },
+  "benchmark_id": "B004",
+  "claim": "Four deliberately modified inequalities are rejected with explicit counterexample witnesses.",
+  "environment": {
+    "cpu_count": 4,
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.12.3",
+    "sympy": "1.14.0"
+  },
+  "limitations": [
+    "Counterexample counts are domain-specific and not comparable to prior unreproducible domains"
+  ],
+  "mce_runtime_eval": "NOT_RUN",
+  "metrics": {
+    "wall_seconds": 3.174633
+  },
+  "not_mce_runtime": true,
+  "notes": [],
+  "organization": "Anthropic",
+  "primary_urls": [
+    "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+  ],
+  "provenance": {
+    "arithmetic": "SymPy exact",
+    "assumptions": [
+      "Same domain as verify.py",
+      "Modified inequalities are not claimed by the manuscript"
+    ],
+    "repo_commit": "7e427db1ac576dec1f73ca33587b02dc10364aca",
+    "sources": [
+      {
+        "author": "Claude / Anthropic",
+        "reported_date": "2026-08-11",
+        "role": "primary_manuscript_pdf",
+        "sha256": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+        "targets": [
+          "Lemma 3.2 Eq. (3.1)",
+          "Lemma 5.6 Eq. (5.13)"
+        ],
+        "title": "More Than Two Thirds of the Zeros of the Riemann Zeta Function Are Simple and on the Critical Line",
+        "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+      }
+    ]
+  },
+  "scope": "Adversarial modifications of Eq. (3.1) on the same documented domain.",
+  "standalone_reference": true,
+  "tests": {},
+  "verdict": "FINITE_DOMAIN_PASS",
+  "version": "0.1.0",
+  "witnesses": [
+    {
+      "P": [
+        [
+          0
+        ]
+      ],
+      "Q": [
+        [
+          2
+        ]
+      ],
+      "b": 1,
+      "d": 1,
+      "r": 0
+    },
+    {
+      "P": [
+        [
+          1
+        ]
+      ],
+      "Q": [
+        [
+          0
+        ]
+      ],
+      "b": 0,
+      "d": 1,
+      "r": 1
+    },
+    {
+      "P": [
+        [
+          0
+        ]
+      ],
+      "Q": [
+        [
+          1
+        ]
+      ],
+      "b": 1,
+      "d": 1,
+      "r": 0
+    },
+    {
+      "P": [
+        [
+          0
+        ]
+      ],
+      "Q": [
+        [
+          1
+        ]
+      ],
+      "b": 1,
+      "d": 1,
+      "r": 0
+    }
+  ]
+}

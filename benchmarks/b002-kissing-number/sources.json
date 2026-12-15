@@ -22,6 +22,6 @@
   "derived_artifact": {
     "name": "kissing_vectors.json",
     "description": "593 integer vectors extracted from the pinned notebook cell",
-    "sha256": "30d7aa6992eaccd575ba98e1130b8794653921ade686af27adedbb72e65c21ba"
+    "sha256": "5b3457bdae7853fcd553e580ab1d17f5aee7d47d73d440454362b3a1f33de5ff"
   }
 }
