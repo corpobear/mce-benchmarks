@@ -17,7 +17,7 @@ Full public tree of `corpobear/mce-benchmarks` on this branch, including scripts
 | Secrets, credentials, private API endpoints | **Not present** |
 | References to MCE | Policy/denial language only (`NOT_RUN`, “not proprietary MCE”) |
 | Third-party PDFs/notebooks in git | **Not committed** (fetch+SHA-256; caches gitignored) |
-| License choice for original code | Apache-2.0 proposed (owner approval) |
+| License for original code | Apache-2.0 (LICENSE) |
 | Anthropic PDF redistribution | **Fetch-only**; do not relicense under Apache-2.0 without clearance (`third_party_notices/`) |
 | OpenAI math / AlphaEvolve materials | Apache-2.0 upstream; pin+fetch preferred |
 

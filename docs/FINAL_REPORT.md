@@ -53,8 +53,8 @@ All four benchmarks have independently executed reference verifications with adv
 
 ## Blockers / remaining work
 
-- Owner review of draft PR; no merge/release/visibility change without approval
-- Confirm Apache-2.0 for original code; clarify Anthropic PDF redistribution
+- Discrepancies vs prior targets are summarized in the root `README.md` (not only commit messages)
+- Anthropic PDF remains fetch-only pending redistribution clarity
 - Optional: enlarge B004 domain; optional alternate B002 corruption models for literature comparison
 - Future authorized MCE SUT adapter remains **out of this repository**
 
