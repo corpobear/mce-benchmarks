@@ -11,8 +11,8 @@ Do **not** merge to default, publish a GitHub Release, or change visibility unti
 - [x] Animations from executed results (4 GIFs)
 - [x] IP/security audit written
 - [ ] Owner review of draft PR
-- [ ] Owner approval of Apache-2.0 for original code
-- [ ] Owner decision on Anthropic PDF redistribution / NOTICE text
+- [x] Original code licensed Apache-2.0 (`LICENSE`)
+- [ ] Owner decision on Anthropic PDF redistribution / NOTICE text (fetch-only today)
 - [ ] Merge to default (owner only)
 - [ ] Optional tagged release notes (owner only)
 

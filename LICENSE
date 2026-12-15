@@ -200,6 +200,6 @@
    See the License for the specific language governing permissions and
    limitations under the License.
 
-NOTE: Independently authored benchmark code in this repository is offered under
-Apache-2.0 subject to owner approval of the public license choice. Third-party
-research artifacts remain under their own licenses; see third_party_notices/.
+NOTE: Independently authored code and documentation in this repository are under
+Apache-2.0 as stated above. Third-party research artifacts (PDFs, notebooks, data)
+remain under their own upstream licenses; see third_party_notices/.
